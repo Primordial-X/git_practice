@@ -2,3 +2,4 @@ My first Git project
 Learning Git step by step
 Learning git push
 Learning git pull from GitHub
+Learning git fetch
